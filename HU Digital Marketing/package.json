@@ -1,0 +1,21 @@
+{
+  "name": "haridwar-university-content-marketing-platform",
+  "version": "1.0.0",
+  "description": "Responsive content marketing platform for Haridwar University",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "keywords": [
+    "haridwar-university",
+    "education",
+    "content-marketing",
+    "seo",
+    "responsive-website"
+  ],
+  "author": "OpenAI Codex",
+  "license": "MIT",
+  "dependencies": {
+    "express": "^4.21.2"
+  }
+}
